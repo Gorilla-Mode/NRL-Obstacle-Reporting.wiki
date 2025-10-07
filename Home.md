@@ -6,6 +6,8 @@
 - .NET 9.0
 - Docker Compose
 - Xunit tests
+- Nsubstitute
+- Tailwindcss
 - MariaDB
 - MVC : Model View Controller framework
 
