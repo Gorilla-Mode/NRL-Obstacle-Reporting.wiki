@@ -3,6 +3,10 @@
 > **Description:** Prompts user to create necessary environment variables, and generates a .env file. The application is then deployed
 > 
 > **Usage:**  `./build.ps1`
+>
+> **Requirements**:
+> - Powershell
+> - Windows, maybe (Not tested on mac or linux)
 
 ## Options / flags
 | Flag   | Description                                                                                                     |
