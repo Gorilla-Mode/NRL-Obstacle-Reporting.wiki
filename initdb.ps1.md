@@ -20,6 +20,7 @@
 |-------- |--------------------------------------------------------------------------------------------------|
 | default | Injects sql script from same dir to container, and executes the script inside the container      |
 | `-ni`   | **no inject**. Stops script from injecting sql into container                                    |
-| `-ne`   | **no execute**. Stops script from executing sql script inside container                          |                               
+| `-ne`   | **no execute**. Stops script from executing sql script inside container                          | 
+| `-r`    | **rebuild**. Rebuilds database clearing all data, resulting in an empty database.                |                             
 | `-h`    | **helper**. Displays all available flags and their description                                   |
 
