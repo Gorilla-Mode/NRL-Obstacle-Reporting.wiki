@@ -7,10 +7,10 @@
 > **Requirements**:
 > - Powershell
 > - Database container
->   - **Container must be named db**
+>   - **Container must be named `db`**
 >   - must be running
 > - SQL Script
->    - **Script must be named db.slq**
+>    - **Script must be named `db.slq`**
 >    - Valid sql script 
 > - Valid .env file, check [.env setup](https://github.com/Gorilla-Mode/NRL-Obstacle-Reporting/wiki/env-setup)
 > - Windows, maybe (Not tested on mac or linux)
