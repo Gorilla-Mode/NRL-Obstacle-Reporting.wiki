@@ -14,7 +14,8 @@
 | default| Creates .env file, and runs docker-compose up                                                                   |
 | `-c`   | **clean**. Cleans up previous any compose. Removes any containers, images and volumes defined in docker-compose |
 | `-f`   | **force**. Forces creation of .env file, overwriting current file if it already exists                          |
-| `-nc`  | **no compose**. Stops docker-compose up from running, script then only generates .env file                      |                                  
+| `-nc`  | **no compose**. Stops docker-compose up from running, script then only generates .env file                      |
+| `-r`  | **rebuild**. Rebuilds docker container without generating a new .env file                                        |                                  
 | `-h`   | **helper**. Displays all available flags and their description                                                  |
 
 Most flags can be combined, but some are incompatible such as `-nc` and `-c` (don't make any sense do a clean compose and no compose💀💀)
