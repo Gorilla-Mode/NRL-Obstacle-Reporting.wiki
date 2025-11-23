@@ -19,3 +19,7 @@
 | `-r`   | **rebuild**. Drops existing database, rebuilds the database, and injects and executes `db.sql`                   |                                  
 | `-h`   | **helper**. Displays all available flags and their description                                                   |
 
+## Code
+
+[mockdata.ps1](https://github.com/Gorilla-Mode/NRL-Obstacle-Reporting/blob/main/mockdata.ps1)
+
