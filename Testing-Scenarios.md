@@ -15,6 +15,8 @@ Note: Currently under development, asp-identity fucked them all
 > on what works, doesn't work, and what needs improvement. We haven't been able to test the application in use with real pilots. However, we have 
 > been able so show it and receive feedback during QnA's. Further we've also tested it with other students and professors.
 
+TODO: add links or something like that to the users tests we did for deliverable 4
+
 
 ## Security Testing
 
