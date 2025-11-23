@@ -47,9 +47,12 @@ Note: Currently under development, asp-identity fucked them all
 ## Feature Testing
 
 > [!NOTE]
-> The goal of our feature testing is to make sure different features of the application behave as expected and intended.
+> The goal of our feature testing is to make sure different features of the application behave as expected and intended. It is also used to list what
+> features we intend the application to have, and confirm if they have been implemented.
 
 ### 1. Pilot tests
+
+These tests target the pilot role in the application
 
 | Test                                                                                | Result  | Notes                       | How | 
 | ------------------------------------------------------------------------------------|---------|-----------------------------| --- |
@@ -68,13 +71,36 @@ Note: Currently under development, asp-identity fucked them all
 | A pilot is able to check if a submitted obstacle has been approved or rejected | Pending | NOTE | HOW |
 | A pilot is able to filter their submitted obstacles based on their status e.g approved, pending, rejected | Pending | NOTE | HOW |
 | Visual confirmation when pilot submits or saves an obstacle as draft with data from read db is displayed | Pending | NOTE | HOW |
+| Features a mobile friendly interface targeting ipads | Pending | NOTE | HOW |
+| The application is able to be used without problem on phones | Pending | NOTE | HOW |
+| The application allows for offline access to registration features | Pending | NOTE | HOW |
+| Visual indication of any missing required input fields | Pending | NOTE | HOW |
+| A pilot is able to upload an image of the obstacle | Pending | NOTE | HOW |
 
 ## 2. Registrar tests
 
+These tests target the registrar role in the application
+
 | Test                                                                                | Result  | Notes                       | How | 
 | ------------------------------------------------------------------------------------|---------|-----------------------------| --- |
+| A registrar is able to view all submitted reports  | Pending | NOTE | HOW |
+| A registrar is able to get a detailed view of a report showing obstacle on map  | Pending | NOTE | HOW |
+| A registrar is able to see contact information of the pilot that submitted the obstacle | Pending | NOTE | HOW |
+| A registrar is able to reject, approve, or delete an obstacle  | Pending | NOTE | HOW |
+| A registrar is able to view an image of the obstacle in the application or download it | Pending | NOTE | HOW |
+| A registrar is able to filter obstacles based on type, status, marking, and illumination | Pending | NOTE | HOW |
+| The registrar has a desktop friendly interface | Pending | NOTE | HOW |
+| A registrar is able to to sort columns in table listing obstacles numerically and alphabetically  | Pending | NOTE | HOW |
+| A registrar is able to search rows in table listing submitted obstacles | Pending | NOTE | HOW |
+| A registrar has quick access buttons to view pending, approved, and rejected reports  | Pending | NOTE | HOW |
+| A registrar has quick access buttons to view pending, approved, and rejected report that they have been assigned or completed  | Pending | NOTE | HOW |
+| A registrar can be assigned to an organization | Pending | NOTE | HOW |
+| A registrar with higher rank can assign obstacles to other registrars they have access over | Pending | NOTE | HOW |
+| A registrar is able to click on any obstacle in the table listing them for a detailed view  | Pending | NOTE | HOW |
 
 ## 3. Admin tests
+
+These tests target the admin role in the application
 
 | Test                                                                                | Result  | Notes                       | How | 
 | ------------------------------------------------------------------------------------|---------|-----------------------------| --- |
@@ -85,6 +111,8 @@ Note: Currently under development, asp-identity fucked them all
 | An Admin can change the role of an existing user  | Pending | NOTE | HOW |
 
 ## 4. General tests
+
+These tests target all users of the application
 
 | Test                                                                                | Result  | Notes                       | How | 
 | ------------------------------------------------------------------------------------|---------|-----------------------------| --- |
