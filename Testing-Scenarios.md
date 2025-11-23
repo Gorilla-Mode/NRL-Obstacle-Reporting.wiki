@@ -29,7 +29,7 @@ Note: Currently under development, asp-identity fucked them all
 | CSP Policy allows own and selected scripts only | Success | currently on branch [security-csrf](https://github.com/Gorilla-Mode/NRL-Obstacle-Reporting/tree/feat/security_csrf) | Check changing or adding a script without updating csp |
 | Invalid or missing anti-forgery token throws HTTP 400 | Success |  | Remove or change anti-forgery token field and post |
 | Docker container uses a defined user, to limit root access | Fail| No user is currently defined, which defaults to root | Use command `docker exec CONTAINERNAME whoami` in database and application container, and confirm output is NOT root | 
-| Database uses a defined user, to limit root access | Fail | NOW ITS ACTUALLY DEFINED AS ROOT! | Use command `SELECT CURRENT_USER;` and confirm output is NOT root |
+| Database uses a defined user, to limit root access | Fail | CURRENTY ITS ACTUALLY DEFINED AS ROOT! | Use command `SELECT CURRENT_USER;` and confirm output is NOT root |
 | Protection against SQL injection in HTTP POST and HTTP GET | Success | Scripts are saved in Database | Use script `'; DROP TABLE Obstacle; --` in input fields for posts. And put inside in query string for gets. Confirm that obstacle table still exists |
 
 ## Internal Tests
@@ -48,3 +48,23 @@ Note: Currently under development, asp-identity fucked them all
 
 > [!NOTE]
 > The goal of our feature testing is to make sure different features of the application behave as expected and intended.
+
+### 1. Pilot tests
+
+| Test                                                                                | Result  | Notes                       | How | 
+| ------------------------------------------------------------------------------------|---------|-----------------------------| --- |
+| A pilot is able to submit an obstacle | RES | NOTE | HOW |
+| A pilot is able to save an obstacle as a draft at any stage of the reporting process | RES | NOTE | HOW |
+| A pilot is able edit a draft and save it| RES | NOTE | HOW |
+| A pilot is able to submit a draft once model requirements are met | RES | NOTE | HOW |
+| Obstacle type selected by pilot defines drawing options | RES | NOTE | HOW |
+| A pilot can simply click on the map to draw an obstacle | RES | NOTE | HOW |
+| A pilot is able to track their current GPS position | RES | NOTE | HOW |
+| The map view is set to current coordinates  | RES | NOTE | HOW |
+| A marked is added for the pilots current coordinates | RES | NOTE | HOW |
+| GPS coordinates are saved if pilot saves an obstacle as draft even on step 1 | RES | NOTE | HOW |
+| A pilot is able inspect submitted reports | RES | NOTE | HOW |
+| A pilot is able inspect their drafts | RES | NOTE | HOW |
+| A pilot is able to check if a submitted obstacle has been approved or rejected | RES | NOTE | HOW |
+| A pilot is able to filter their submitted obstacles based on their status e.g approved, pending, rejected | RES | NOTE | HOW |
+| Visual confirmation when pilot submits or saves an obstacle as draft with data from read db is displayed | RES | NOTE | HOW |
