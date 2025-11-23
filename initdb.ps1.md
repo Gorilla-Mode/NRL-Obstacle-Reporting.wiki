@@ -2,8 +2,10 @@
 >[!NOTE]
 > **Description:** Copies sql file from same dir as script to container and executes the script in the container
 > 
-> **Usage:**  `./initdb.ps1`
->
+> **Usage:**  
+>```powershell
+>.\initdb.ps1
+>```
 > **Requirements**:
 > - Powershell
 > - Database container
