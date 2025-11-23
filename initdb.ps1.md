@@ -24,3 +24,7 @@
 | `-r`    | **rebuild**. Rebuilds database clearing all data, resulting in an empty database.                |                             
 | `-h`    | **helper**. Displays all available flags and their description                                   |
 
+## Code
+[initdb.ps1](https://github.com/Gorilla-Mode/NRL-Obstacle-Reporting/blob/main/initdb.ps1)
+[main sql](https://github.com/Gorilla-Mode/NRL-Obstacle-Reporting/blob/main/db.sql)
+
