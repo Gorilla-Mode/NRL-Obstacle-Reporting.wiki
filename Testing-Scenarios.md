@@ -50,7 +50,7 @@ Note: Currently under development, asp-identity fucked them all
 > The goal of our feature testing is to make sure different features of the application behave as expected and intended. It is also used to list what
 > features we intend the application to have, and confirm if they have been implemented.
 
-### 1. Pilot tests
+### Pilot tests
 
 These tests target the pilot role in the application
 
@@ -77,7 +77,7 @@ These tests target the pilot role in the application
 | Visual indication of any missing required input fields | Pending | NOTE | HOW |
 | A pilot is able to upload an image of the obstacle | Pending | NOTE | HOW |
 
-### 2. Registrar tests
+### Registrar tests
 
 These tests target the registrar role in the application
 
@@ -98,7 +98,7 @@ These tests target the registrar role in the application
 | A registrar with higher rank can assign obstacles to other registrars they have access over | Pending | NOTE | HOW |
 | A registrar is able to click on any obstacle in the table listing them for a detailed view  | Pending | NOTE | HOW |
 
-### 3. Admin tests
+### Admin tests
 
 These tests target the admin role in the application
 
@@ -110,7 +110,7 @@ These tests target the admin role in the application
 | An Admin is able to create an organization | Pending | NOTE | HOW |
 | An Admin can change the role of an existing user  | Pending | NOTE | HOW |
 
-### 4. General tests
+### General tests
 
 These tests target all users of the application
 
