@@ -2,7 +2,10 @@
 >[!NOTE]
 > **Description:** Create a defined amount of rows of SQL to fill user and obstacle tables with data. Script generates just numbers which won't work     > properly when using the application. The script is designed for testing the database not the application.
 > 
-> **Usage:**  `./mockdata.ps1`
+> **Usage:**  
+>```powershell
+>.\mockdata.ps1
+>```
 >
 > **Requirements**:
 > - Powershell
