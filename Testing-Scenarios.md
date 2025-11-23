@@ -77,7 +77,7 @@ These tests target the pilot role in the application
 | Visual indication of any missing required input fields | Pending | NOTE | HOW |
 | A pilot is able to upload an image of the obstacle | Pending | NOTE | HOW |
 
-## 2. Registrar tests
+### 2. Registrar tests
 
 These tests target the registrar role in the application
 
@@ -98,7 +98,7 @@ These tests target the registrar role in the application
 | A registrar with higher rank can assign obstacles to other registrars they have access over | Pending | NOTE | HOW |
 | A registrar is able to click on any obstacle in the table listing them for a detailed view  | Pending | NOTE | HOW |
 
-## 3. Admin tests
+### 3. Admin tests
 
 These tests target the admin role in the application
 
@@ -110,7 +110,7 @@ These tests target the admin role in the application
 | An Admin is able to create an organization | Pending | NOTE | HOW |
 | An Admin can change the role of an existing user  | Pending | NOTE | HOW |
 
-## 4. General tests
+### 4. General tests
 
 These tests target all users of the application
 
