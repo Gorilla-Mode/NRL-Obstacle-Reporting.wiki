@@ -58,26 +58,26 @@ These tests target the pilot role in the application
 
 | Test                                                                                | Result  | Notes                       | How | 
 | ------------------------------------------------------------------------------------|---------|-----------------------------| --- |
-| A pilot is able to submit an obstacle | Pending | NOTE | HOW |
-| A pilot is able to save an obstacle as a draft at any stage of the reporting process | Pending | NOTE | HOW |
-| A pilot is able edit a draft and save it| Pending | NOTE | HOW |
-| A pilot is able to submit a draft once model requirements are met | Pending | NOTE | HOW |
-| Obstacle type selected by pilot defines drawing options | Pending | NOTE | HOW |
-| A pilot can simply click on the map to draw an obstacle | Pending | NOTE | HOW |
-| A pilot is able to track their current GPS position | Pending | NOTE | HOW |
-| The map view is set to current coordinates  | Pending | NOTE | HOW |
-| A marked is added for the pilots current coordinates | Pending | NOTE | HOW |
-| GPS coordinates are saved if pilot saves an obstacle as draft even on step 1 | Pending | NOTE | HOW |
-| A pilot is able inspect submitted reports | Pending | NOTE | HOW |
-| A pilot is able inspect their drafts | Pending | NOTE | HOW |
-| A pilot is able to check if a submitted obstacle has been approved or rejected | Pending | NOTE | HOW |
-| A pilot is able to filter their submitted obstacles based on their status e.g approved, pending, rejected | Pending | NOTE | HOW |
-| Visual confirmation when pilot submits or saves an obstacle as draft with data from read db is displayed | Pending | NOTE | HOW |
-| Features a mobile friendly interface targeting ipads | Pending | NOTE | HOW |
-| The application is able to be used without problem on phones | Pending | NOTE | HOW |
-| The application allows for offline access to registration features | Pending | NOTE | HOW |
-| Visual indication of any missing required input fields | Pending | NOTE | HOW |
-| A pilot is able to upload an image of the obstacle | Pending | NOTE | HOW |
+| A pilot is able to submit an obstacle | Success | Obstacle saved and in registred obstacles | Login as a pilot → Register new obstacle → choose height and type → draw geometry → submit|
+| A pilot is able to save an obstacle as a draft at any stage of the reporting process | Success | Draft is saved correctly no matter which step the pilot is on | Start creating an obstacle → Press “Save draft” on any step → Check that the draft appears under “View drafts” |
+| A pilot is able edit a draft and save it| Success | Draft updates correctly and is stored | Open draft → Edit fields → Save |
+| A pilot is able to submit a draft once model requirements are met | Success | Pilot can submit the draft as soon as required fields (type, height, geometry) are completed. Step 3 is optional and does not block submission | Create obstacle → fill required fields → save draft → reopen draft → final step → submit |
+| Obstacle type selected by pilot defines drawing options | Success | Correct drawing tools appear based on selected obstacle type |  Change obstacle type → check available drawing options on map |
+| A pilot can simply click on the map to draw an obstacle | Success | Map registers click and draws the correct geometry | Click on the map → confirm that geometry is created |
+| A pilot is able to track their current GPS position | Success | System fetches GPS once on load | Open map as pilot → map loads → auto-locates pilot once |
+| The map view is set to current coordinates  | Success | Map centers automatically on pilot’s coordinates on load |  Open map as pilot → map loads → verify map centers on the fetched GPS coordinates |
+| A marked is added for the pilots current coordinates | Success | Marker is automatically placed at pilot’s GPS location | Open map as pilot → map loads → verify that a marker appears at the fetched GPS coordinates |
+| GPS coordinates are saved if pilot saves an obstacle as draft even on step 1 | Success | Draft retains GPS coordinates when reopened | My drafts” → verify coordinates are still present |
+| A pilot is able inspect submitted reports | Success | Submitted reports are displayed correctly under “View reports” | Submit an obstacle → navigate to “View reports” → verify submitted report is listed and can be opened |
+| A pilot is able inspect their drafts | Success | Draft details load correctly in the View Draft page | Save obstacle as draft → go to “View drafts” → click “View draft” → verify all draft data loads correctly |
+| A pilot is able to check if a submitted obstacle has been approved or rejected | Fail | View Reports does not display approval/rejection status; feature not implemented | Submit an obstacle → open “View reports” → status field missing |
+| A pilot is able to filter their submitted obstacles based on their status e.g approved, pending, rejected | Fail | Filtering by status is not implemented in View Reports | Open “View reports” → attempt to filter by status → no filtering options available |
+| Visual confirmation when pilot submits or saves an obstacle as draft with data from read db is displayed | Success | Overview page shows correct obstacle data fetched from DB | Submit or save draft → confirmation page loads → verify overview displays saved DB values |
+| Features a mobile friendly interface targeting ipads | Success | Layout and map work correctly on tablet screen sizes | Test in Chrome device toolbar (iPad) → verify layout, buttons, forms and map behave correctly |
+| The application is able to be used without problem on phones | Success | Works on phones with minor layout issues but fully usable | Test on phone or Chrome device toolbar → verify steps, map, and buttons function even if layout is not perfect |
+| The application allows for offline access to registration features | Fail | Application does not support offline usage; registration features require network connection | Disable internet → try accessing registration pages → app fails to load or function without connection |
+| Visual indication of any missing required input fields | Success | Required fields show red border and error message when left empty | Leave required fields empty → attempt to proceed/submit → verify red border and validation message appear |
+| A pilot is able to upload an image of the obstacle | Fail | Image upload is not implemented; no option available for pilots to add images | Navigate to obstacle creation → look for image upload field → none present, feature not supported |
 
 ### Registrar tests
 
