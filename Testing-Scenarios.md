@@ -109,7 +109,7 @@ These tests target the admin role in the application
 | An Admin is able to see users in the system | Success | Admin overview lists all users with correct details | Log in as admin → open Manage users → verify user ID, username, email, phone and role are displayed |
 | An Admin can create a new user with a given role | Success | Admin can assign roles and create users successfully | Log in as admin → go to Create User → enter user info → select role → save → verify new user appears in user list |
 | An Admin is able to assign a user to an organization | Fail | Feature not implemented; no option for assigning users to organizations | Log in as admin → check user management pages → no functionality available for assigning organization |
-| An Admin is able to create an organization | An Admin is able to create an organization | Fail | Feature not implemented; no support for creating organizations | Log in as admin → look for organization creation option → no functionality available |
+| An Admin is able to create an organization | Fail | Feature not implemented; no support for creating organizations | Log in as admin → look for organization creation option → no functionality available |
 | An Admin can change the role of an existing user  | Fail | Role change functionality not implemented; admin cannot update user roles | Log in as admin → open manage users → attempt to change role → no option available |
 
 ### General tests
