@@ -117,5 +117,5 @@ These tests target all users of the application
 
 | Test                                                                                | Result  | Notes                       | How | 
 | ------------------------------------------------------------------------------------|---------|-----------------------------| --- |
-| A user is able to change their password | Pending | NOTE | HOW |
-| A user is able to change their password, if forgotten | Pending | NOTE | HOW |
+| A user is able to change their password | Fail | Password change functionality is not implemented; users cannot change their password| no functionality available, the feature is missing |
+| A user is able to change their password, if forgotten | Pending | Password reset functionality for forgotten passwords is not implemented; users cannot change the password if forgotten | no reset process exists,  the feature is missing |
