@@ -85,20 +85,19 @@ These tests target the registrar role in the application
 
 | Test                                                                                | Result  | Notes                       | How | 
 | ------------------------------------------------------------------------------------|---------|-----------------------------| --- |
-| A registrar is able to view all submitted reports  | Pending | NOTE | HOW |
-| A registrar is able to get a detailed view of a report showing obstacle on map  | Pending | NOTE | HOW |
-| A registrar is able to see contact information of the pilot that submitted the obstacle | Pending | NOTE | HOW |
-| A registrar is able to reject, approve, or delete an obstacle  | Pending | NOTE | HOW |
-| A registrar is able to view an image of the obstacle in the application or download it | Pending | NOTE | HOW |
-| A registrar is able to filter obstacles based on type, status, marking, and illumination | Pending | NOTE | HOW |
-| The registrar has a desktop friendly interface | Pending | NOTE | HOW |
-| A registrar is able to to sort columns in table listing obstacles numerically and alphabetically  | Pending | NOTE | HOW |
-| A registrar is able to search rows in table listing submitted obstacles | Pending | NOTE | HOW |
-| A registrar has quick access buttons to view pending, approved, and rejected reports  | Pending | NOTE | HOW |
-| A registrar has quick access buttons to view pending, approved, and rejected report that they have been assigned or completed  | Pending | NOTE | HOW |
-| A registrar can be assigned to an organization | Pending | NOTE | HOW |
-| A registrar with higher rank can assign obstacles to other registrars they have access over | Pending | NOTE | HOW |
-| A registrar is able to click on any obstacle in the table listing them for a detailed view  | Pending | NOTE | HOW |
+| A registrar is able to view all submitted reports  | Success | All reports are listed in a table on the main registrar dashboard | Log in as a registrar -> Automatically shown after login, can also click at the All button to get all of the submitted reports |
+| A registrar is able to get a detailed view of a report showing obstacle on map  | Success |  review the reports to ensure it meets the requirements | Click a table row to open full report view with map and metadata |
+| A registrar is able to see contact information of the pilot that submitted the obstacle | Success | Contact details are shown under 'User Information' in the report | Click a table row to open full report and see the contact info "email", "phone number" and "organization" over the user who have submitted the obstacle |
+| A registrar is able to reject, approve, or delete an obstacle  | Success | Registrar can manage report status on the report details side | Use action buttons "accept", "reject", "delete" in the detailed report view |
+| A registrar is able to view an image of the obstacle in the application or download it | Fail | Image upload/download feature is not implemented; buttons are visible but not functional| A registrar is able to filter obstacles based on type, status, marking, and illumination | Success | Filtering options are implemented and work correctly in the registrar dashboard | Open the obstacle table → use filter dropdowns for type, status, marking, illumination or the serach bar →  the table updates and shows only matching obstacles |
+| The registrar has a desktop friendly interface | Success | The interface adapts well to desktop screens, with tables, buttons, and navigation clearly displayed | Open the application on a desktop browser → verify that layout, forms, and map scale correctly → confirm usability |
+| A registrar is able to sort columns in table listing obstacles numerically and alphabetically  | Fail | Sorting functionality is not implemented; clicking on table headers does not change the order of obstacles | attempt to find any sorting controls → none are available, feature missing. |
+| A registrar is able to search rows in table listing submitted obstacles | Success | Search functionality is implemented; registrars can quickly find reports by type or keyword in the searcher | use the search field to enter keywords or apply filters by type → verify that only matching rows are displayed. |
+| A registrar has quick access buttons to view pending, approved, and rejected reports  | Success | Four large quick access buttons are available at the top, and status filtering via dropdown works correctly | use the quick access buttons (Pending, Approved, Rejected, All) or select status from the dropdown → the table updates to show only matching reports |
+| A registrar has quick access buttons to view pending, approved, and rejected report that they have been assigned or completed  | Fail | there are no functional quick access buttons for assigned or completed report | HOW |
+| A registrar can be assigned to an organization | Fail | The feature is not implemented; there is no button or option in the interface to assign a registrar to an organization | attempt to find assignment functionality → no option available,  the feature is missing |
+| A registrar with higher rank can assign obstacles to other registrars they have access over | Fail | Role‑based assignment functionality is not implemented; registrars cannot reassign obstacles to others | No buttons or controls exist, the feature is not available|
+| A registrar is able to click on any obstacle in the table listing them for a detailed view  | Success | Detailed view functionality is implemented; registrars can open individual obstacle entries for more information | Open the obstacle table → click on any obstacle row →  a detailed report detail view page opens showing full obstacle information |
 
 ### Admin tests
 
