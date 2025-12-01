@@ -6,7 +6,6 @@
 
 See [Unit test project](https://github.com/Gorilla-Mode/NRL-Obstacle-Reporting/tree/main/NRLObstacleReporting.UnitTests)
 
-Note: Currently under development, asp-identity fucked them all
 
 ## User Testing
 
@@ -98,6 +97,8 @@ These tests target the registrar role in the application
 | A registrar can be assigned to an organization | Fail | The feature is not implemented; there is no button or option in the interface to assign a registrar to an organization | attempt to find assignment functionality → no option available,  the feature is missing |
 | A registrar with higher rank can assign obstacles to other registrars they have access over | Fail | Role‑based assignment functionality is not implemented; registrars cannot reassign obstacles to others | No buttons or controls exist, the feature is not available|
 | A registrar is able to click on any obstacle in the table listing them for a detailed view  | Success | Detailed view functionality is implemented; registrars can open individual obstacle entries for more information | Open the obstacle table → click on any obstacle row →  a detailed report detail view page opens showing full obstacle information |
+| A registrar is able to see which registrar has updated the status of an obstacle | Fail | Not implemented | ID of registrar that has edited is visible in obstacle metadata in detail view |
+| A registrar is able so see a complete log of an obstacle, including every updated step, and who has updated it | Fail | Not implemented, requires a new db table that stores versions of every obstacle | A button in detail view that lists every version of the obstacle | 
 
 ### Admin tests
 
