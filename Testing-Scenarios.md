@@ -14,7 +14,7 @@ See [Unit test project](https://github.com/Gorilla-Mode/NRL-Obstacle-Reporting/t
 > on what works, doesn't work, and what needs improvement. We haven't been able to test the application in use with real pilots. However, we have 
 > been able so show it and receive feedback during QnA's. Further we've also tested it with other students and professors.
 
- [User Testing](https://docs.google.com/document/d/1H8Actvp1OCChoieL5fVEix_-PC5ZDOpeIR3RIDrtajc/edit?tab=t.0)
+See [User Testing](må finne ut hvordan jeg kan legge til link til en pdf fil)
 
 
 ## Security Testing
