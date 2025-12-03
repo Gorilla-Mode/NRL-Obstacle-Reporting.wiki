@@ -34,7 +34,17 @@ MariaDB is the database we choose to use for this application
 
 **Source**: https://mariadb.org/
 
-### MVC : Model View Controller framework
+### Dapper
+The ORM used for this application is dapper, due to its speed and simplicity.
+
+**Source**: https://github.com/DapperLib/Dapper
+
+### SQLite
+Due to dapper being difficult, to unit test properly we decided to use SQLite to run tests on, due it's portability and ease of use.
+
+**Source**: https://github.com/DapperLib/Dapper
+
+### ASP.NET MVC : Model View Controller framework
 MVC is the design framework we chose to structure our application after
 ![img.png](img.png) 
 
