@@ -42,7 +42,7 @@ The ORM used for this application is dapper, due to its speed and simplicity.
 ### SQLite
 Due to dapper being difficult, to unit test properly we decided to use SQLite to run tests on, due it's portability and ease of use.
 
-**Source**: https://github.com/DapperLib/Dapper
+**Source**: https://sqlite.org/index.html
 
 ### ASP.NET MVC : Model View Controller framework
 MVC is the design framework we chose to structure our application after
