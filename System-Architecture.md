@@ -7,6 +7,9 @@
 - Nsubstitute
 - Tailwindcss
 - MariaDB
+- Dapper
+- SQLite
+- ASP.NET
 - MVC : Model View Controller framework
 
 ### .NET 9.0
