@@ -40,7 +40,8 @@ The ORM used for this application is dapper, due to its speed and simplicity.
 **Source**: https://github.com/DapperLib/Dapper
 
 ### SQLite
-Due to dapper being difficult, to unit test properly we decided to use SQLite to run tests on, due it's portability and ease of use.
+Due to dapper being difficult to test properly we decided to use SQLite to run tests on, due it's portability and ease of use.
+This way we're able to test the queries against a real database.
 
 **Source**: https://sqlite.org/index.html
 
