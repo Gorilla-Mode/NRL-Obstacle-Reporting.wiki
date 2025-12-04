@@ -23,7 +23,9 @@
 | default | Injects sql script from same dir to container, and executes the script inside the container      |
 | `-ni`   | **no inject**. Stops script from injecting sql into container                                    |
 | `-ne`   | **no execute**. Stops script from executing sql script inside container                          | 
-| `-r`    | **rebuild**. Rebuilds database clearing all data, resulting in an empty database.                |                             
+| `-r`    | **rebuild**. Rebuilds database clearing all data, resulting in an empty database.                |
+| `-rc`    | **Restart container**. Restarts docker containers                                               | 
+| `-l`    | **logger**. Attached logger to command line, useful for confirming integration tests. `-rc` required|                              
 | `-h`    | **helper**. Displays all available flags and their description                                   |
 
 ## Code
